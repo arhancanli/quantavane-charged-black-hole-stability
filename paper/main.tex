@@ -1,0 +1,262 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}{Lemma}\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\s}{\sigma}\newcommand{\la}{\lambda}\newcommand{\Ph}{\Phi}\newcommand{\rs}{r_*}\newcommand{\cA}{\mathcal A}
+\newcommand{\re}{\operatorname{Re}}\newcommand{\wt}{\widetilde}\newcommand{\wh}{\widehat}\newcommand{\tfr}[2]{{\textstyle\frac{#1}{#2}}}
+\newcommand{\RN}{Reissner--Nordstr\"om}
+\emergencystretch=1.5em
+\title{Scalar-type gravitational modes of charged static black holes\\ with a cosmological constant}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 24 December 2026. Not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+We study linear perturbations of scalar type of charged static black holes in Einstein--Maxwell theory with a cosmological constant $\Lambda$, using the master equations of Kodama and Ishibashi. For $\Lambda<0$ we prove that no such mode grows if the metric and the electric potential at infinity are kept fixed: for every charge up to and including the extremal one, every $D\ge4$, and spherical, flat and hyperbolic horizons. For $D=4$ this was proved before with a different condition at infinity, for $D=5$ to $11$ it was known numerically. For $\Lambda>0$ and round horizons we prove that in every $D\ge7$ every extremal hole has a growing mode, and so have the non-extremal holes near it. Konoplya and Zhidenko discovered this instability numerically, and Dias and Santos traced it to the region near the horizon and found it numerically at extremality for all values of $\Lambda$. In $D=6$ the extremal hole has a growing mode exactly for $(67-4\sqrt{10})/108<Q^2/r_h^6<(67+4\sqrt{10})/108$, the range in which the near-horizon mass violates the Breitenlohner--Freedman bound; outside it no scalar-type mode grows. The growth in $D=6$ is extremely slow: the largest rate is about $1.4\times10^{-14}/r_h$ (numerical). \emph{Limits:} single modes of the linearised equations; no decay rate; the threshold for non-extremal holes stays open.
+\end{abstract}
+
+\section{The question and the results}
+\subsection{What was known}\label{known}
+\emph{Equations and proofs.} Kodama and Ishibashi \cite{KI2} reduced the perturbations of charged static black holes in $D$ dimensions to decoupled master equations. For tensor-type and vector-type perturbations of holes with maximally symmetric horizon they proved mode stability for every $D$, $\Lambda$ and charge, and for scalar-type perturbations of charged holes in $D=4,5$ with $\Lambda\ge0$ and in $D=4$ with $\Lambda<0$. The other entries for charged holes in the scalar column of Table~I of their review \cite{IK11} are question marks, and the review says that for charged anti-de~Sitter holes ``it may still be possible to analytically prove'' stability. For $\Lambda=0$ Vitchev \cite{Vi} proved $D=6$ to $11$ with computer assistance; a short proof for all $D$ is in \cite{Ca}, together with neutral holes with $\Lambda\neq0$.
+
+\emph{Anti-de~Sitter.} Konoplya and Zhidenko \cite{KZ2} found no growing mode of charged holes for $D=5$ to $11$ numerically. Tanabe \cite{Ta} found none at leading order in $1/D$. For $D=4$ Liu, Su and Zeng \cite{LSZ} derived the condition on the master fields that keeps the metric and the field strength at infinity fixed, and computed quasinormal modes with it.
+
+\emph{De~Sitter.} Konoplya and Zhidenko \cite{KZ3} discovered numerically that charged holes with large charge and $\Lambda$ are unstable for $D\ge7$. They left open whether the extremal hole in $D=6$ is stable. Cardoso, Lemos and Marques \cite{CLM} showed the instability analytically for $r_h$ close to the cosmological radius $r_c$ and gave the threshold there, and with a sufficient integral criterion they found it for a wide range of parameters in $D>6$; for $D=6$ their methods were inconclusive. Tanabe \cite{Ta} obtained a critical charge and a static mode at leading order in $1/D$. For extremal holes in $D=7$ to $11$ Konoplya and Zhidenko \cite{KZ4} fitted a positive critical value of $r_h/r_c$. Dias and Santos \cite{DS} explained the origin of the instability: near an extremal horizon the mode is a scalar field in AdS$_2$ whose mass can violate the Breitenlohner--Freedman bound. In $D=6$ this happens in a window of $r_h/r_c$, drawn in their Fig.~2 as two dashed lines which we read off at about $0.42$ and $0.65$. In $D\ge7$ they found the instability numerically at extremality for all $0<r_h/r_c<1$, without a critical value. In $D=6$ they computed growing modes inside the window. Their introduction states the instability for all extremal holes with $D\ge6$ and calls the evidence for $D=6$ ``substantially weaker''; for the rest of the range in $D=6$ they ``believe this case should behave much like'' the higher dimensions. Cai, Li and Sun \cite{CLS} studied the same questions with a Gauss--Bonnet term.
+
+\emph{Products and near-horizon geometry.} The masses of the modes on (A)dS$_p\times S^n$ with flux are due to Bousso, DeWolfe and Myers \cite{BDM}. Hinterbichler, Levin and Zukowski \cite[Section~6.9]{HLZ} state the $D=6$ window in words for the product AdS$_2\times S^4$: an ``additional window of stability opens for $N=4$ above a new critical $\Lambda>0$''; black holes are not mentioned there. See also \cite{Kin,KiM}. That a violation of the AdS$_2$ bound destabilises the whole black hole was shown by Durkee and Reall \cite[Section~4.2]{DR} for a scalar field on static extremal holes with a trial function, and for gravitational perturbations with $\Lambda\le0$ by Hollands and Wald \cite{HW} and Hollands and Ishibashi \cite{HI}.
+
+\emph{What is added here.} A proof for $\Lambda<0$ in $D\ge5$ with the condition at infinity derived (for $D=4$ the condition is due to \cite{LSZ}, and the proof covers it); a proof that for $D\ge7$ the whole extremal family is unstable, also where the near-horizon bound holds; and for $D=6$ the closed form of the window, a proof that the hole itself is unstable inside it, and a proof that no scalar-type mode grows outside it. We have not found an earlier proof of these statements. Section~\ref{search} lists where we looked and which places refused.
+
+\subsection{Setting}\label{set}
+Let $D=n+2$, $n\ge2$, $N=n-1$, and
+\begin{equation}\label{metric} ds^2=-f\,dt^2+\frac{dr^2}f+r^2\gamma_{ij}dz^idz^j,\qquad f=K-\la r^2-\frac{2M}{r^{N}}+\frac{Q^2}{r^{2N}},\qquad \la=\frac{2\Lambda}{n(n+1)},\end{equation}
+where $\gamma$ is a complete metric with Ricci tensor $NK\gamma$, $K\in\{1,0,-1\}$. The background field strength is $E_0\,dr\wedge dt$ up to sign with $E_0=e\,r^{-n}$ and $Q^2=\kappa^2e^2/(nN)$, in the conventions of \cite{KI2}. We work in the region outside the event horizon $r_h$ where $f>0$; for $\la>0$ it ends at the cosmological horizon $r_c$. As usual $d\rs=dr/f$. The hole is \emph{extremal} if $f(r_h)=f'(r_h)=0$; for $\la>0$ this means here that the event horizon and the inner (Cauchy) horizon coincide while $r_h<r_c$. We use
+\[ q=\frac{Q^2}{r_h^{2N}},\qquad s=\Bigl(\frac{r_h}r\Bigr)^{N}. \]
+Let $S$ be a function on the horizon space with $\Delta_\gamma S=-k^2S$, $k^2>0$, and $m=k^2-nK\ge0$. (For $K=1$, $k^2\ge n$ by Lichnerowicz. The case $k^2=0$ is a change of $M$ and $Q$ by Birkhoff's theorem.) A \emph{scalar-type mode} is a perturbation of metric and potential built from $S$ and its derivatives, with coefficients $e^{\s t}$ times functions of $r$, that solves the linearised Einstein--Maxwell equations; we use the gauge-invariant variables $F$, $F_{ab}$ of the metric and the Maxwell master field $\cA$ of \cite[(5.7), (5.19)]{KI2}, with $a,b\in\{t,r\}$. On the round sphere $k^2=l(l+n-1)$. For $l=1$ ($m=0$) only one, electromagnetic, degree of freedom remains \cite[App.~D]{KI2}; for $l\ge2$ there are two.
+
+\emph{Conditions at the ends.} (H) \emph{Regular at the future horizon}: the gauge-invariant variables in the coordinates $t+\rs$, $r$ are smooth at $r_h$ (for $l=1$ these variables depend on the gauge, and we ask this in some gauge); for $\la>0$ we ask the same at the future cosmological horizon with $t-\rs$. (I) For $\la<0$, \emph{the boundary metric and the boundary potential are fixed}: in some gauge all components of the metric perturbation in the orthonormal frame $f^{1/2}dt,f^{-1/2}dr,r\,e^i$ tend to $0$ for $r\to\infty$, and so do the components $\delta F_{ti}$ of the field strength along the boundary, with respect to $dt$ and $e^i$. A \emph{growing mode} is a mode with $\re\s>0$ that satisfies these conditions and is not a change of coordinates.
+
+\subsection{Results}
+Let $\Ph_-$ (gravitational) and $\Ph_+$ (electromagnetic) be the master fields of \cite{KI2}, with $-d^2\Ph_\pm/d\rs^2+V_{\pm}\Ph_\pm=-\s^2\Ph_\pm$; see Section~\ref{sM}.
+
+\begin{theorem}\label{A} Let $\la<0$, $K\in\{1,0,-1\}$, $D\ge4$ and $Q\ne0$. All masses with an event horizon are allowed, the extremal hole included.
+\begin{enumerate}\setlength{\itemsep}{1pt}
+\item[(a)] For every $k^2>0$ with $m>0$ there is no growing scalar-type mode: none with $\re\s>0$ that is regular at the future horizon and keeps the boundary metric and the boundary potential fixed.
+\item[(b)] The same holds for $K=1$, $k^2=n$ ($l=1$ on the sphere), where only the electromagnetic mode $\Ph_+$ is left.
+\item[(c)] For $m>0$, $-d^2/d\rs^2+V_\pm\ge0$ on smooth functions with compact support in $r>r_h$. This also holds for $\la=0$, $K=1$, and for $V_+$ if $m=0$.
+\end{enumerate}\end{theorem}
+For $D=4$ and the condition $\Ph_\pm\to0$ at infinity this is due to Kodama and Ishibashi. For $Q=0$ see \cite{Ca}. For $D\ge7$ condition (I) holds automatically for solutions of finite energy, so there is nothing to choose; in $D=4,5,6$ other conditions exist and are not treated.
+
+\begin{theorem}\label{B} Let $\la>0$, $D\ge7$ and let the horizon be the round sphere. Every extremal hole has a growing scalar-type mode with $l=2$. Every extremal hole has a neighbourhood in the space of the parameters $(M,Q,\la)$ in which all non-extremal holes have one too.
+\end{theorem}
+\begin{theorem}\label{Six} Let $\la>0$, $D=6$ and let the horizon be the round sphere. The extremal hole has a growing scalar-type mode if and only if
+\begin{equation}\label{band}\frac{67-4\sqrt{10}}{108}<\frac{Q^2}{r_h^6}<\frac{67+4\sqrt{10}}{108}.\end{equation}
+The growing modes have $l=2$ and belong to $\Ph_-$. For extremal holes outside the interval, end points included, no scalar-type mode with any $l$ grows.
+\end{theorem}
+Numerically the interval is $0.50325<Q^2/r_h^6<0.73749$, within the range $\frac14<Q^2/r_h^6<1$ of all extremal holes. The same interval is $0.4217<r_h/r_c<0.6485$, or $1.5750<\Lambda r_h^2<2.9805$. As in Theorem~\ref{B}, each hole inside it has a neighbourhood of unstable non-extremal holes.
+
+\begin{corollary}\label{cor} The three question marks for charged holes with $\la<0$, $D\ge5$ ($K=1,0,-1$) in the scalar column of Table~I of \cite{IK11} can be replaced by ``OK'', for all compact Einstein horizons and with condition (I). With the results of \cite{KI2} for the other types, a charged static black hole with $\la<0$ and maximally symmetric horizon has no growing mode in any $D\ge4$, for the boundary conditions stated there. For $\la>0$ the entry cannot become ``OK'' for any $D\ge6$. \end{corollary}
+The last sentence was known from numerical work \cite{KZ3,DS}.
+
+\subsection{What the theorems say and what they do not say}\label{limits}
+\emph{``Unstable''} means here: there is one regular mode that grows like $e^{\s t}$. \emph{``No growing mode''} means only that; it is not decay. No rate, no bound for sums of infinitely many modes and no non-linear statement follows, and at extremal horizons derivatives of perturbations can grow like powers of time even without a growing mode \cite{Ar}. The tensor and vector types are cited, not treated.
+
+\emph{In $D=6$ the instability is extremely weak} (all numbers in this paragraph are numerical, Section~\ref{sNum}). For $Q^2/r_h^6=0.62$ the rate is $\s r_h\approx8\times10^{-15}$, and with this value fixed the growing mode is gone as soon as $r_hf'(r_h)$ exceeds about $1.15\times10^{-13}$. So the neighbourhood of unstable non-extremal holes exists, but it is tiny: in the mass, at fixed charge and $\Lambda$, it is a relative distance of order $10^{-27}$ from the extremal value (an estimate). In $D=7$ the corresponding numbers at $Q^2/r_h^{8}=1/2$ are $8.5\times10^{-3}$ and $0.08$.
+
+\emph{Round horizons.} Theorems~\ref{B} and~\ref{Six} are for the round sphere. For other Einstein horizons Theorem~\ref{Six} is false: with horizon $S^2\times S^2$ and $Q^2/r_h^6=1/2$, outside \eqref{band}, there is a growing mode (Section~\ref{sN}).
+
+\emph{Open.} The threshold curve for non-extremal holes with $\la>0$; the non-extremal holes in $D=6$ away from the interval \eqref{band} and its neighbourhood, also those next to an extremal hole without a growing mode; other conditions at infinity for $\la<0$ in $D=4,5,6$; rotating holes.
+
+\subsection{The search for earlier work}\label{search}
+On 24 December 2026 we read \cite{KZ3,CLM,KZ4,DS,Ta,CLS,BDM,HLZ,DR,HI,IK11} in the relevant parts and \cite{KZ2,HW,Kin,KiM,Vi} in abstract. We looked through INSPIRE: all titles that cite \cite{DS}; the lists citing \cite{CLM,KZ4,Ta,KZ2,BDM,KZ3} (filtered by words); titles since September 2026 with ``stability'' and ``black hole''; titles on extremal horizons since 2020. In DataCite, which contains Zenodo and arXiv, we looked at titles on charged holes, on \RN--de~Sitter and on Kodama--Ishibashi, and in arXiv at one week of gr-qc and hep-th; part of these lists was seen only in summary, so something may have been missed. On hexagonmath.org the public list of works has 11 entries for ``black hole'' and 13 for ``de~Sitter'', none on this subject. Not available: Semantic Scholar and OpenAlex (requests refused) and one doctoral thesis (Southampton) that cites \cite{DS} (server refused). Not searched: Google Scholar, ADS, HAL.
+
+\section{Master fields, metric and horizons}\label{sM}
+\subsection{The two fields}
+From now on $r_h=1$, so $q=Q^2$ and $s=r^{-N}$. Let $x=2M$, and let $A\ge0\ge A'$ be the roots of
+\begin{equation}\label{Aeq} A^2-(n+1)xA=4mq .\end{equation}
+Since $f(1)=0$,
+\begin{equation}\label{fp} f'(1)=(n+1)x-2nq-2K\ \ge0 .\end{equation}
+If $q>0$, then $A>0$: this is clear for $m>0$, and for $m=0$ one has $K=1$ and $x>0$ by \eqref{fp}. Put
+\[H_-=m+\tfr{nA}2s,\qquad H_+=1-\frac{2nq}As,\qquad h_\pm=r^{n/2-1}H_\pm,\qquad u_\pm=h_\pm\Ph_\pm .\]
+For $q=0$ replace $2nq/A$ by its limit $-nA'/(2m)$. These are the functions of \cite[(5.62)]{KI2}, and $H_+H_-=H:=m+\frac{n(n+1)}2xs-n^2qs^2$. The potentials are printed in \cite[(5.61)--(5.63)]{KI2}. The choice $S=fh_\pm'/h_\pm$ brings them to a short form \cite[(8.20), (8.22)]{IK11}:
+\begin{equation}\label{U} V_\pm+fS'-S^2=\frac{f\,U_\pm}{r^2},\qquad U_\pm=k^2\Bigl(1+\frac2n\frac{rH_\pm'}{H_\pm}\Bigr),\qquad U_-=\frac{k^2\,[2m-(n-2)As]}{2H_-} .\end{equation}
+So the master equation becomes
+\begin{equation}\label{ueq}\Bigl(\frac f{h^2}u'\Bigr)'=\Bigl(\frac{U}{r^2h^2}+\frac{\s^2}{fh^2}\Bigr)u .\end{equation}
+We checked the two potentials against the linearised Einstein--Maxwell equations of the full metric, in modular arithmetic at random values of all parameters including $n$, $\la$ and the charge (program 3).
+
+\subsection{From the master fields to the metric}
+Let $\wt F=r^{n-2}F$, $X=r^{n-2}(F^t_t-2F)$, $Y=r^{n-2}(F^r_r-2F)$, $Z=r^{n-2}F^r_t$. The equations give $X+Y=-2n\wt F$. We normalise $\Ph_+$ without the factor $Q$ of \cite[(5.57a)]{KI2}. Put $D_0=A^2+4mq>0$.
+\begin{lemma}\label{L1} With $W=[AH_+u_-+4nq\,H_-u_+]/D_0$ and $\wh W=[AH_+u_-'+4nq\,H_-u_+']/D_0$,
+\begin{equation}\label{rec} \cA=-\frac e{nD_0}\,(u_--nAu_+),\quad \wt F=\frac1{2H}\Bigl[\frac{k^2W}{nr}+f\,\wh W\Bigr],\quad X=\frac{\wh W}n-2(r\wt F)',\quad Z=-\s\Bigl[\frac Wn-2r\wt F\Bigr].\end{equation}
+\end{lemma}
+\begin{proof} By \cite[(5.56), (5.57)]{KI2} and with $\psi=r^{n/2-1}\Ph$, $u_-=H_-[AH_+\psi-\frac{4nq}e\cA]$ and $u_+=H_+[\frac1nH_-\psi+\frac Ae\cA]$. Since $4nqH_-+nA^2H_+=nD_0$, this gives the formula for $\cA$ and $W=H\psi$. The definition of $\Ph$ \cite[(5.37)]{KI2} is the formula for $Z$. In \cite[(5.52a)]{KI2}, $2H-nrf'+2nf=2k^2$, so
+\[2H\wt F=\frac{k^2W}{nr}+fW'+\frac{2n^2Nq}{e\,r^n}f\cA .\]
+As $s'=-Nr^{-n}$, differentiation of $W$ gives $W'=\wh W-\frac{2nq}{D_0}s'(u_--nAu_+)=\wh W-\frac{2n^2Nq}{e\,r^n}\cA$, and the Maxwell term cancels. The equation \cite[(5.34c)]{KI2} is $Z'=-\s[X-\frac{2nNq}{e\,r^n}\cA]$; insert $Z$ and $W'$, and the Maxwell terms cancel again.\end{proof}
+All of \eqref{rec} was also confirmed by program 3 from the field equations.
+
+\begin{lemma}\label{L2} Let $\re\s>0$. A mode is regular at the future event horizon if and only if $e^{-\s\rs}\Ph_\pm$ are smooth at $r_h$, extremal horizons included. The same holds at $r_c$ with $e^{\s\rs}\Ph_\pm$.\end{lemma}
+\begin{proof} If the variables are smooth, so are $\Ph$ and $\cA$, which are scalars on the $(t,r)$ space built from $F$, $F_{ab}$ and the field strength; hence $\Ph_\pm$. (We use $H_\pm>0$, Lemma~\ref{plus} below.) Conversely write $u=e^{\s\rs}\breve u(r)$ and use $\breve{\ }$ in the same way for $W$ and $\wt F$; $f\partial_r$ becomes $\s+f\partial_r$. By \eqref{rec} $\wt F$, $Z$ and $fX$ are then smooth, up to the factor $e^{\s\rs}$ that belongs to $e^{\s v}$. In the coordinates $v=t+\rs$ and $r$ the components are $F_{vv}=F_{tt}$, $F_{vr}=f^{-1}F^r_t+F^t_t$ and the new $rr$ component $-2f^{-2}r^{2-n}\,[fX+Z+nf\wt F]$, where $X+Y=-2n\wt F$ was used. By \eqref{rec} the last bracket is $f$ times
+\begin{equation}\label{reg}\tfr1n(\breve W'+J)-2(r\breve F)'+n\breve F,\qquad J=-\frac{2nq}{D_0}\,Nr^{-n}(\breve u_--nA\breve u_+),\end{equation}
+so all components are smooth if \eqref{reg} is $f$ times a smooth function. At an extremal horizon $f$ has a double zero, and this is more than the vanishing of \eqref{reg} at $r_h$. So we compute near the horizon modulo $f$: $a\equiv b$ means that $a-b$ is $f$ times a smooth function. For the comparison at a given radius we choose units in which it is $r=1$; the relations used do not refer to $r_h$. Then $H=k^2+\frac n2f'-nf\equiv k^2+\frac n2f'$. Inserting $\breve F$, one finds that \eqref{reg} is $\equiv0$ if and only if
+\[(2\s+f')\breve W'\equiv J\Bigl(\frac{2k^2}n-f'\Bigr)+\breve W\Bigl[\Bigl(\frac{2k^2}n+2\s\Bigr)\Bigl(\frac{H'}H+\frac n2\Bigr)-2\s\Bigr].\]
+It is enough to have one field. Let $\eta_\pm=H_\pm'/H_\pm$. For $u_-$ alone $J=-\eta_+\breve W$ and $\breve W'=(\breve u_-'/\breve u_-+\eta_+)\breve W$; for $u_+$ alone the same holds with $\eta_-$ instead of $\eta_+$. Equation \eqref{ueq} gives $(2\s+f')\breve u'\equiv[U+2\s(\frac n2-1+\eta)]\breve u$ with the $\eta$ of the field itself, because $f\breve u''\equiv0$. With $H'/H=\eta_++\eta_-$ and $U=k^2(1+\frac2n\eta)$ both sides agree modulo $f$, for a simple and for a double zero. The components of the field strength are $\cA$, $D_a\cA$ and $F$ with smooth factors \cite[(5.17), (5.19)]{KI2}. At $r_c$ replace $\s$ by $-\s$; there $f'<0$ and $-2\s+f'\ne0$.\end{proof}
+The solution that tends to $0$ at a horizon has this form. For a simple zero of $f$ this is the theory of regular singular points. For a double zero $e^{-\s\rs}\Ph_\pm$ has an expansion in powers of $r-r_h$ and is $C^\infty$ but in general not analytic, because the singular point is irregular. So (H) says that $\Ph_\pm\to0$, exponentially in $\rs$, at the horizons.
+
+\section{The boundary data at infinity}\label{sB}
+\begin{proposition}\label{PB} Let $\la<0$, $q>0$, $m>0$, $\s\neq0$. A scalar-type mode keeps the boundary metric and the boundary potential fixed if and only if $(f/h_-^2)\,u_-'\to0$ and $(f/h_+^2)\,u_+'\to0$ for $r\to\infty$.\end{proposition}
+\begin{proof} Here $f\sim-\la r^2$, $h_-\sim m\,r^{n/2-1}$, $h_+\sim r^{n/2-1}$, and by \eqref{ueq} $(\frac f{h^2}u')'=O(r^{-n})u$. So $u=O(1)+O(r^{n-3})$, with $\log r$ for $n=3$, and $r^{4-n}u_\pm'$ have limits $b_\pm$. In \eqref{rec} $r^{2-n}\cdot\frac{W}{r}\to0$, so
+\begin{equation}\label{F0} F\ \to\ F_\infty=-\la\,\frac{Ab_-+4nmq\,b_+}{2mD_0},\qquad rF'\to0,\end{equation}
+and $F^t_t-2F=r^{2-n}X\to-2(n-1)F_\infty$, because $r^{2-n}\wh W=O(r^{-2})$ and $r^{2-n}(r^{n-1}F)'=(n-1)F+rF'$; $rF'\to0$ holds since by \eqref{ueq} $r^{4-n}u_\pm'$ is a limit plus $O(r^{1-n})+O(r^{-2}\log r)$, with derivative smaller by $1/r$.
+
+\emph{Metric.} In a general gauge \cite[(5.7)]{KI2} $f_{ab}=F_{ab}-D_aX_b-D_bX_a$ and $H_L=F-\frac{H_T}n-\frac frX_r$, where $X_a=\frac rk(f_a+\frac rkD_aH_T)$. If all frame components tend to $0$, then $H_L,H_T\to0$, so $\frac frX_r=F+o(1)$, and $f_t/r\to0$ gives $X_t=o(r^2)$. The $tt$ component divided by $f$ is $[-F^t_t-2\s X_t/f+f'X_r]S$, and $rf'/f\to2$. Hence $F^t_t-2F\to0$ and $F_\infty=0$. Conversely, let $F_\infty=0$. Then $F$, $rF'$, $F^t_t$, $F^r_r=-F^t_t-2(n-2)F$ and $F_{rt}=r^{2-n}Z/f$ tend to $0$, and in the gauge $H_T=0$, $X_t=0$, $X_r=rF/f$ all frame components do.
+
+\emph{Potential.} By \cite[(5.10b), (5.17)]{KI2} $\delta F_{ti}=\pm k\,r^{2-n}f\cA'\,S_i\pm kE_0fX_r\,S_i$, and in the gauges above $E_0fX_r=O(r^{1-n})\to0$. So the second condition is $r^{4-n}\cA'\to0$, that is $b_-=nA\,b_+$ by \eqref{rec}. The two conditions $Ab_-+4nmq\,b_+=0$ and $b_--nAb_+=0$ have the determinant $-n(A^2+4mq)=-nD_0\ne0$. So $b_-=b_+=0$.\end{proof}
+Near infinity both potentials behave as in the neutral case: for $n\ge5$ a solution with $b\ne0$ is not square integrable in $\rs$, for $n=3,4$ the condition $b=0$ gives the Friedrichs extension, and for $n=2$ it is a Robin condition for $\Ph_\pm$, not $\Ph_\pm\to0$; it agrees with \cite[(46)]{LSZ}, and for $Q=0$ see \cite{Ca}.
+
+\emph{The case $m=0$.} Here $K=1$, $k^2=n$, $A'=0$. There is no $H_T$. One puts $H_T=0$ in the definitions, and then $F$, $F_{ab}$ and $\cA$ depend on the gauge, namely on the function $\ell(t,r)$ in the part $r^2\ell S_i$ of the vector field that generates the change of coordinates. With $\frac Wn=-\frac Z\s+2r\wt F$ the two fields are $u_+=\frac Wn+\frac AeH_+\cA$ and $u_-=nAu_+-\frac{nA^2}e\cA$. A change of gauge adds $-\frac Ak\ell H_+$ to $\frac Wn$ and $\frac ek\ell$ to $\cA$. So $u_+$ is the same in every gauge, in agreement with \cite[App.~D]{KI2}, and $u_-$ changes by $-\frac{nA^2}k\ell$. The equations of Section~\ref{sM} hold in the gauges with $X+Y=-2n\wt F$ \cite[App.~D]{KI2}. This relation is kept by the solutions $\ell$ of $(r^nf\ell')'=[\s^2r^n/f-(n-2)r^{n-2}]\ell$, and for $m=0$ this is equation \eqref{ueq} for $u_-$. So $\ell=\frac k{nA^2}u_-$ leads to the gauge $\Ph_-=0$. There \eqref{rec} gives $\cA=\frac eAu_+$ and $\wt F=\frac{2nq}{A^2H_+}[\frac{k^2u_+}{nr}+fu_+']$.
+
+\emph{For $m=0$ and $\re\s>0$ condition (I) holds if and only if $(f/h_+^2)u_+'\to0$, that is $b_+=0$.} If $b_+=0$, the proof of Proposition~\ref{PB} shows that (I) holds in the gauge $\Ph_-=0$, $X_t=0$, $X_r=rF/f$. Conversely let (I) hold in some gauge. In the gauge just named the frame components of the metric are bounded, and $\delta F_{ti}$ tends to a non-zero multiple of $b_+S_i$. Let $T_t$, $T^r$ and $\ell$ describe the vector field between the two gauges. The changes of $H_L$, of $f_t/r$ and of the $tt$ component are bounded:
+\[\tfr kn\,\ell+\tfr1r\,T^r=O(1),\qquad-\s\ell+\tfr k{r^2}\,T_t=O(1),\qquad-\tfr{2\s}f\,T_t+\tfr{f'}f\,T^r=O(1).\]
+Since $f\sim-\la r^2$ and $k^2=n$, elimination of $T_t$ and $T^r$ gives $(\s^2-\la)\,\ell=O(1)+o(|\ell|)$. For $\re\s>0$ one has $\s^2\ne\la$, so $\ell=O(1)$ and $T^r=O(r)$. This changes $\delta F_{ti}$ only by $O(E_0T^r)=O(r^{1-n})$. Hence $b_+=0$.
+
+\section{The energy}\label{sE}
+For either field let
+\begin{equation}\label{E} E[u]=\int\Bigl(f\,u'^2+\frac{U}{r^2}u^2\Bigr)\frac{dr}{h^2},\end{equation}
+which equals $\int(\Ph_*^2+V\Ph^2)\,d\rs$ for $u=h\Ph$ of compact support, $\Ph_*=d\Ph/d\rs$. At fixed $A$ the functions $h$ and $U$ are fixed, and $E$ is increasing in $f$: $\la$ and the charge enter only there. This is the idea of all proofs below.
+\begin{lemma}\label{L4} Let $w=-rH_\pm'/(NH_\pm)$, so $w=\frac{nA}2\frac s{H_-}$ for $\Ph_-$. For every smooth $P(r)$ and $S=f\frac{h'}h+\frac Pr$ one has $V+fS'-S^2=fC/r^2$ with
+\begin{equation}\label{C} C=U+rP'-NP+2NwP-\frac{P^2}f,\qquad U=k^2\Bigl(1-\frac{2N}nw\Bigr),\end{equation}
+\begin{equation}\label{en}\frac{fu'^2}{h^2}+\frac{Uu^2}{r^2h^2}+\Bigl(\frac{Pu^2}{rh^2}\Bigr)'=\frac f{h^2}\Bigl(u'+\frac{Pu}{rf}\Bigr)^2+\frac{Cu^2}{r^2h^2}.\end{equation}
+For $\Ph_-$ and $P=\theta(1-s)$ with a constant $\theta$, for every $\varphi>0$ and with $B=nA/(2m)$,
+\begin{equation}\label{C1} C=\Bigl[k^2-N\theta-\frac{\theta^2}\varphi\Bigr]+\frac{2Ns}{1+Bs}\Bigl[\theta-B\Bigl(\frac{k^2}n-\theta\Bigr)\Bigr]+\theta^2\Bigl[\frac1\varphi-\frac{(1-s)^2}f\Bigr].\end{equation}\end{lemma}
+\begin{proof} $rh'/h=\frac n2-1-Nw$, and \eqref{C} follows from \eqref{U}; \eqref{en} is the same identity for $u$. For \eqref{C1} insert $rP'=\theta Ns$ and $w=Bs/(1+Bs)$: the terms with $2N$ add up to $\theta s+\theta(1-s)w-\frac{k^2}nw=\frac s{1+Bs}[\theta+B\theta-\frac{Bk^2}n]$.\end{proof}
+If $C\ge0$, the following conclusion is available. Let $u$ belong to a mode with $\re\s>0$. Multiply \eqref{ueq} by $\bar u$ and integrate:
+\begin{equation}\label{concl}-\s^2\int\frac{|u|^2}{fh^2}dr=\int\Bigl(\frac f{h^2}\Bigl|u'+\frac{Pu}{rf}\Bigr|^2+\frac{C|u|^2}{r^2h^2}\Bigr)dr\ge0,\end{equation}
+provided that $\frac f{h^2}u'\bar u$ and $\frac{P|u|^2}{rh^2}$ vanish at both ends. Then $\s^2\le0$, against $\re\s>0$, so $u=0$. At horizons both vanish exponentially. For $\la<0$ and $b=0$, $u$ is bounded and the second one is $O(r^{1-n})$.
+
+\begin{lemma}\label{plus} For every $\la$ of either sign, every hole with $f'(1)\ge0$ and every $m\ge0$, $H_+>0$ and $U_+>0$ for $r\ge1$ if $q>0$. So $\Ph_+$ never has a growing mode.\end{lemma}
+\begin{proof} Let $m>0$ and $p(z)=z^2-(n+1)xz-4mq$, with roots $A'<0<A$. By \eqref{fp} $(n+1)x\ge2nq+2K$, so $p(2nq)=2q[2n^2q-n(n+1)x-2m]\le-4q(nK+m)=-4qk^2<0$ and $2nq<A$. For $m=0$ one has $K=1$ and $A=(n+1)x\ge2nq+2$. So $H_+\ge1-2nq/A>0$. As $H_+$ increases with $r$, $U_+\ge k^2$ by \eqref{U}. Use \eqref{concl} with $P=0$.\end{proof}
+For $q=0$ and $M\ge0$ one has $H_+=1$, $U_+=k^2$. For $q=0$ and $M<0$ (possible only for $K=-1$) $A=0$, so $U_-=k^2$, and the mode of the metric is $\Ph_+$ with $A'=(n+1)x$: then $mH_+\ge m+\frac n2(n+1)x\ge m+nK=k^2>0$ and again $U_+>0$. With the definition of $H_+$ by $A'$ the proof of Theorem~\ref{A}(c) covers these cases too.
+
+\section{Proof of Theorem \ref{A}}\label{sA}
+It remains to find $P$ with $C\ge0$ for $\Ph_-$, $m>0$. Let $\la\le0$, and $K=1$ if $\la=0$. If $A=0$, then $U_-=k^2$. Let $A>0$. For $K=1$ we write $k^2=l(l+N)$, $m=(l-1)(l+n)$ with real $l>1$.
+
+\emph{Step 1 (comparison at fixed $A$).} By \eqref{Aeq} $(n+1)x=A-4mq/A$, and $-\la=x-q-K$. So the holes with the same $A$ form a family with one parameter $q$, with $-\la$ decreasing in $q$. Along it, with $c=4m/(n+1)^2$ and $a=A/(n+1)$,
+\[\frac{\partial f}{\partial(-\la)}=r^2-\frac{(c/a)s+s^2}{1+c/a}\ge r^2-1\ge0,\qquad\frac{\partial f'(1)}{\partial q}=-\frac{4m}A-2n<0 .\]
+So $q\le q_e$, the value with $f'(1)=0$, and $f\ge f_e$ for $r\ge1$, where $f_e$ is the function $f$ of the extremal member. By \eqref{Aeq} and \eqref{fp}
+\begin{equation}\label{ext} q_e=\frac{A(A-2K)}{2nA+4m}.\end{equation}
+
+\emph{Step 2 (a lower bound of $f$).} (i) $K=1$ and $A\le A_1:=2(l+n)$. Compare with the member with $\la=0$, whose charge $q_0$ satisfies $q_0(1+c/a)=a-1$. Since $a\ge x=1+q-\la\ge1$, $q_0\ge0$; and $q_0\le1$ is $A^2-2(n+1)A\le4m$, that is $A\le(n+1)+(2l+n-1)=A_1$. Hence $f\ge(1-s)(1-q_0s)\ge\varphi(1-s)^2$ with $\varphi=1$.
+
+(ii) All other cases. Then $q_e\ge K$: for $K=0,-1$ this is clear, for $K=1$ $q_e$ increases with $A$ and equals $1$ at $A_1$. With $v=1-s$ and the relations of the extremal hole, $(n+1)x=2(K+nq_e)$ and $-(n+1)\la=N(q_e-K)$,
+\begin{equation}\label{fe} f_e-\varphi v^2=\frac{q_e-K}{n+1}\bigl(Nr^2-N-2v-v^2\bigr),\qquad\varphi=\frac{(n+2)q_e-K}{n+1}>0 .\end{equation}
+Since $Nr^2=N\exp(-\frac2N\ln(1-v))\ge N-2\ln(1-v)\ge N+2v+v^2$, we get $f\ge f_e\ge\varphi(1-s)^2$.
+
+\emph{Step 3.} Let $\theta>0$ solve $\theta^2/\varphi+N\theta=k^2$ and take $P=\theta(1-s)$. In \eqref{C1} the first bracket vanishes and the last is $\ge0$. The middle one is $\ge0$ if and only if $\theta\ge Ak^2/(2m+nA)$, and by the equation for $\theta$ this is
+\begin{equation}\label{ineq}A^2k^2\le\varphi\,(2m+nA)(2m+A).\end{equation}
+In case (i) $\varphi=1$, $\theta=l$, and $Ak^2/(2m+nA)$ increases with $A$ and equals $l$ at $A_1$. In case (ii) one inserts $\varphi$ and $q_e$, and \eqref{ineq} becomes $R(A)\ge0$ with
+\[R(A)=(n+2)A^3+2[m-K(n+1)(n+2)]A^2-4mK(2n+3)A-8m^2K .\]
+For $K=0$ and $K=-1$ all coefficients are $\ge0$. For $K=1$
+\begin{equation}\label{fac}R(A)=(A-A_1)\bigl[(n+2)A^2+2(l-1)(l+2n+2)A+4(l-1)^2(l+n)\bigr],\end{equation}
+which is $\ge0$ for $A\ge A_1$. So $C\ge0$, and (c) follows from \eqref{en} for functions of compact support, together with Lemma~\ref{plus} for $\Ph_+$. For (a), Lemma~\ref{L2} and Proposition~\ref{PB} give the behaviour at the ends needed in \eqref{concl}, for both fields; so $u_\pm=0$, and the mode is a change of coordinates by \eqref{rec}. For (b), $u_+$ does not depend on the gauge. So Lemma~\ref{L2} and the end of Section~\ref{sB} give its behaviour at the ends, and $u_+=0$ by Lemma~\ref{plus} and \eqref{concl}. In the gauge $\Ph_-=0$ nothing is left of the mode.\hfill$\square$
+
+\begin{remark} $C$ vanishes identically only for $K=1$, $\la=0$, $q=1$: the extremal hole in flat space is critical for every $l$. A positive $\la$ lowers $f$ and a negative one raises it. For $D\ge8$ and $l=2$ the critical solution in flat space decays at the horizon and at infinity, and an arbitrarily small $\la>0$ makes the hole unstable; this is why Theorem~\ref{B} has no threshold. For $\la=0$ this section is a shorter proof of \cite[Theorem~5]{Ca}.\end{remark}
+
+\section{Proof of Theorem \ref{B}}\label{sBB}
+Here $K=1$, $n\ge5$, $l=2$, $m=n+2$, $k^2=2(n+1)$. For extremal holes \eqref{fp} and $f(1)=0$ give
+\[x=\frac{2(1+nq)}{n+1},\qquad\la=\frac{N(1-q)}{n+1},\qquad\tfr12f''(1)=N(nq-1),\qquad A=1+nq+\sqrt{(1+nq)^2+4mq},\]
+and $r_h<r_c$ with $\la>0$ means $\frac1n<q<1$. The radicand is a quadratic polynomial in $q$ with positive discriminant, so $A$ is concave in $q$. It is $2$ at $q=0$ and $2(n+2)$ at $q=1$. Hence
+\begin{equation}\label{chord}A\ge2+2(n+1)q .\end{equation}
+Both ends of $\rs$ are complete and $V_-\to0$ there. If $E[u]<0$ for some $u=h_-\Ph$ with $\Ph$ smooth and of compact support, the operator $-d^2/d\rs^2+V_-$ in $L^2(\mathbb R)$ has an eigenvalue $-\s^2<0$. Its eigenfunction decays at both horizons, and with $\Ph_+=0$ it is a growing mode by Lemma~\ref{L2}. The same $u$, pulled to a nearby hole, still has $E<0$, since the support stays between the horizons and the coefficients are continuous in $(M,Q,\la)$. This gives the statement about neighbourhoods. So we need $E[u]<0$ for one $u$, and it is enough to have $u$ that can be approximated.
+
+\subsection{Near the horizon}\label{sa}
+For $r\to1$, $V_-\rs^2\to U_-(1)/(N(nq-1))$. If
+\begin{equation}\label{BF}4U_-(1)+N(nq-1)<0,\end{equation}
+then $V_-=-(\frac14+\nu_0^2+o(1))\rs^{-2}$ with $\nu_0>0$, and $\Ph=|\rs|^{1/2}\chi(\log|\rs|)$ with a long cutoff $\chi$ has negative energy. This is the argument of \cite{DR} and, as a criterion, that of \cite{DS}. $U_-(1)=k^2[2m-(n-2)A]/(2m+nA)$ decreases with $A$, so by \eqref{chord}
+\[4U_-(1)+N(nq-1)\le\frac{32-8(n-2)(n+1)q+N(n^2q^2+nq-2)}{2+nq}.\]
+The numerator is convex in $q$. At $q=\frac1n$ it is $40-8n+\frac{16}n$ and at $q=\frac5n$ it is $44-12n+\frac{80}n$; both are negative for $n\ge6$. So \eqref{BF} holds for $\frac1n<q\le\frac5n$, $n\ge6$.
+
+For $n=5$ ($D=7$) insert \eqref{ext}: $4U_-(1)+4(5q-1)$ has the sign of $(5A-22)(A-14)$, and $A$ runs from $2+\sqrt{9.6}>4.4$ at $q=\frac15$ to $14$ at $q=1$. So \eqref{BF} holds for all $\frac15<q<1$, and $D=7$ is done.
+
+\subsection{A trial function for $n\ge6$, $5/n\le q<1$}
+Let $\varphi=\frac{(n+2)q-1}{n+1}\in(0,1)$, $L=l/\varphi$, $u=(r^N-1)^{-L/N}$, $\nu=2L/N$. Then $\nu<1$, because $q\ge5/n$ and $4n(n+1)<(n-1)(4n+10)$. This $u$ is admissible: near the horizon $\Ph\sim|\rs|^{\nu/2}$, at $r_c$ it tends to a constant, and a cutoff at $|\rs|=\rho$ changes $E$ by $O(\rho^{\nu-1})+O(\rho^{-1})$. We have $u^2=(s/(1-s))^\nu$ and $ru'=-Lu/(1-s)$. We add the derivative of $l(1-s)u^2/(rh^2)$, which vanishes at $r=1$, and use $r^{-n}dr=-ds/N$. With an index $c$ for values at $r_c$, and $A_1=2(l+n)$,
+\begin{equation}\label{T}E[u]=\int_1^{r_c}\frac{T\,u^2}{r^2h^2}dr-\frac{l(1-s_c)s_cu_c^2}{H_c^2},\qquad T=\frac{L^2f}{(1-s)^2}-2lL+l^2+lN(l-1)(A_1-A)\frac s{H_-}.\end{equation}
+As in \eqref{fe}, $f=(1-s)^2-\frac{1-q}{n+1}[Nr^2-2ns+(n+1)s^2]$, and the square bracket is $\ge(n+2)(1-s)^2$. So $f\le\varphi(1-s)^2$. By \eqref{chord} $A_1-A\le2(l+n-1)(1-q)$. Together
+\[T\le l(1-q)\Bigl\{a_1\frac s{H_-}-d_1\Bigr\},\qquad a_1=2N(l-1)(l+n-1),\qquad d_1=\frac{l(n+2)}{(n+2)q-1}.\]
+The integral becomes $\frac1N\int_{s_c}^1T(\frac s{1-s})^\nu\frac{ds}{H_-^2}$. We extend it to $(0,1)$. The error is at most $\frac{l(1-q)}N\,d_1u_c^2\int_0^{s_c}\frac{ds}{H_-^2}=\frac{l(1-q)}N\,d_1u_c^2\frac{s_c}{mH_c}$, and the boundary term in \eqref{T} covers it if
+\begin{equation}\label{cover}Nm(1-s_c)\ge(1-q)\,d_1H_c .\end{equation}
+
+\emph{Proof of \eqref{cover}.} First, $s_c\le\frac1{10}$, because $f>0$ at $s=\frac1{10}$: by the formula for $f$ this is
+\[(1-q)\bigl[N10^{2/N}-\tfr n5+\tfr{n+1}{100}\bigr]<0.81\,(n+1).\]
+$N(10^{2/N}-1)$ decreases with $N$; it is $\le7.56$ for $N\ge5$ and $\le5.25$ for $N\ge18$. With $1-q\le\frac{n-5}n$ the first value suffices for $n\le19$ and the second for $n\ge19$. Next, $A\le2+2nq+\frac{2m}n$ gives $H_c\le m+\frac{nA}{20}\le m+\frac{1}{10}(2n+2+n^2q)$. So \eqref{cover} follows from $0.9N[(n+2)q-1]\ge2.4n+4.4+0.2n^2q$. The difference of the two sides increases with $q$, and at $q=\frac5n$ it is $0.2n+1-\frac9n>0$.
+
+\emph{The integrals.} With $b=\frac{nA}{2m}$, $H_-=m(1+bs)$ and the substitution $\tau=s/(1-s)$,
+\[\int_0^1\!\!\Bigl(\frac s{1-s}\Bigr)^{\!\nu}\!\frac{ds}{(1+bs)^2}=\frac{\Gamma(1+\nu)\Gamma(1-\nu)}{(1+b)^{1+\nu}},\qquad\int_0^1\!\!\Bigl(\frac s{1-s}\Bigr)^{\!\nu}\!\frac{s\,ds}{(1+bs)^3}=\frac{\Gamma(2+\nu)\Gamma(1-\nu)}{2(1+b)^{2+\nu}} .\]
+As $m(1+b)=H_-(1)$, $E[u]<0$ follows from $a_1\frac{1+\nu}{2H_-(1)}<d_1$. By \eqref{chord} $H_-(1)\ge(l+n-1)(l+nq)$, and $N\nu[(n+2)q-1]=2l(n+1)$. For $l=2$ it is therefore enough that
+\[N[(n+2)q-1]+4(n+1)<2(n+2)(2+nq),\quad\text{that is}\quad(n+2)(N-2n)\,q<N+4,\]
+and this is true because $N<2n$.\hfill$\square$
+
+\section{Proof of Theorem \ref{Six}}\label{sSix}
+Let $n=4$, $N=3$, $\frac14<q<1$. By Lemma~\ref{plus} only $\Ph_-$ matters, and only for $l\ge2$, since for $l=1$ it can be set to $0$ by a choice of gauge.
+
+\emph{$l\ge3$.} $A$ increases with $q$, so $A\le2(l+4)$ and $2m-2As\ge2(l+4)(l-3)\ge0$. Hence $U_-\ge0$ and nothing grows.
+
+\emph{$l=2$, inside.} Now $k^2=10$, $m=6$, $H_-=2(3+As)$, $q=\frac{A(A-2)}{8(A+3)}$, and $A$ increases from $2+\sqrt{10}$ at $q=\frac14$ to $12$ at $q=1$. We find
+\begin{equation}\label{quad}4U_-(1)+3(4q-1)=\frac{3A^2-52A+222}{2(A+3)} .\end{equation}
+This is negative exactly for $A$ between $(26\mp\sqrt{10})/3$, and there $q=(67\mp4\sqrt{10})/108$. For these $q$ Section~\ref{sa} gives a growing mode.
+
+\emph{$l=2$, outside.} We take $P=\frac32\,\frac f{1-s}$ in \eqref{C}. With $v=1-s$ write $r^2=(1-v)^{-2/3}=1+\frac23v+\frac59v^2+c_3v^3$; all coefficients of the series are positive, so $c_3=c_3(v)\ge0$. Then, exactly,
+\begin{equation}\label{six}\begin{aligned}(3+As)\,C={}&\frac{3A^2-52A+222}8+\frac{A^3-12A^2+66A-72}{8(A+3)}\,v+\frac{A(12-A)(A+2)}{2(A+3)}\,v^2\\&+\frac9{20}(1-q)\,[\,15+12s-7As+16As^2\,]\,c_3v .\end{aligned}\end{equation}
+Outside the open interval \eqref{band} the first term is $\ge0$. The cubic is increasing in $A$ and equals $83$ at $A=5$, and $A>5$. The third term is $\ge0$ since $A\le12$. The square bracket is a quadratic in $s$ with discriminant $49A^2-1128A+144$, which is negative for $5\le A\le12$. So $C\ge0$ between the horizons. $P$ is smooth and vanishes at both horizons, and \eqref{concl} shows that nothing grows. The statement about neighbourhoods is proved as in Section~\ref{sBB}.\hfill$\square$
+
+\begin{remark}[the near-horizon part is not new] The value $U_-(1)$ is the mass of the mode in AdS$_2\times S^n$. In closed form $U_-(1)=k^2+\kappa_2-\sqrt{\kappa_2^2+4N^2qk^2}$ with $\kappa_2=\frac12f''(1)=N(nq-1)$; this agrees with \cite[(5.77)--(5.79)]{KI2} and with the masses in \cite{BDM,HLZ}, and the window in $D=6$ is stated in words in \cite{HLZ} and plotted in \cite{DS}. We have not found the closed form \eqref{band} of its ends. The theorem adds that nothing else happens between the horizons. The expectation in \cite{DS} that the instability in $D=6$ extends to all extremal holes, as it does in $D\ge7$, does not hold; all growing modes plotted there lie inside the interval.\end{remark}
+
+\section{Two remarks}\label{sN}
+\emph{The known threshold near the Nariai limit.} Let $r_h\to r_c$ with $q\to q_0$, $0\le q_0<\frac1n$, for the round sphere. Then $U_-(r)$ tends to $U_-(1)$ of the limit, uniformly in $r_h\le r\le r_c$. If $U_-(1)>0$, then $E\ge0$. If $U_-(1)<0$, then $u=1$, cut off at large $|\rs|$, gives $E<0$. The sign is that of $2-(n-2)A/m$, and $A/m$ decreases with $m$ by \eqref{Aeq}, so $l=2$ decides for all $l$ at once. With $A^2-2(1+nq_0)A=4mq_0$ the result is: a growing mode close to the limit if $q_0>\frac2{(D-3)(D-4)}$, none if $q_0<\frac2{(D-3)(D-4)}$; for $D\le6$ the first case does not occur because of $q_0<\frac1n$. This threshold is \emph{not} a result of this paper. It is the condition \cite[(24) and Table~I]{CLM} of Cardoso, Lemos and Marques for this limit, and for the product dS$_p\times S^n$ it is due to Bousso, DeWolfe and Myers \cite[(4.21)]{BDM}; at $p=2$ their formula is the one above. The test with $u=1$ is the criterion used in \cite{CLM}.
+
+\emph{Horizons that are not round.} Let $D=6$ and let the horizon be $S^2\times S^2$ with Ricci tensor $3\gamma$. The lowest eigenvalue is $k^2=6$, $m=2$. At $q=\frac12$, $A=3+\sqrt{13}$ and $4U_-(1)+3(4q-1)=\frac{27-9A}{1+A}<0$, so by Section~\ref{sa} the extremal hole has a growing mode, although $q<(67-4\sqrt{10})/108$. In the neutral case non-round horizons are treated in \cite{Ca}.
+
+\section{Numerical values}\label{sNum}
+The numbers here come from program 4 (floating point) and are not part of any proof.
+\begin{center}\small\begin{tabular}{lllll}
+$D$&$q=Q^2/r_h^{2D-6}$&$r_h/r_c$&near-horizon bound&$\s r_h$, $l=2$\\\hline
+7&0.50&0.637&violated&$8.51\times10^{-3}$\\
+10&0.95&0.197&respected&$2.5\times10^{-3}$\\
+6&0.60&0.552&violated&$1.4\times10^{-14}$\\
+6&0.62&0.533&violated&$8.2\times10^{-15}$\\
+6&0.50 and 0.74&0.652 and 0.419&respected&none above $10^{-30}$
+\end{tabular}\end{center}
+The line $D=10$ shows why Section~\ref{sa} is not enough. In $D=6$ the largest value of $\s r_c$ on a coarse grid is $2.55\times10^{-14}$ at $r_h/r_c=0.55$. This agrees with the peak in the left panel of Fig.~2 of \cite{DS}, as far as it can be read off. The rate is so small because the violation of the bound is small: if $U_-(1)/\kappa_2=-\frac14-\nu_0^2$, then $\nu_0^2\le0.0084$, and rates scale like $e^{-\pi/\nu_0}\approx10^{-15}$. At fixed $q$ the growing mode ends at $r_hf'(r_h)\approx1.15\times10^{-13}$ for $D=6$, $q=0.62$ and at about $0.08$ for $D=7$, $q=0.5$.
+
+\section*{Programs}
+The folder \texttt{programs} of the repository
+\begin{center}\url{https://github.com/arhancanli/quantavane-charged-black-hole-stability}\end{center}
+contains four programs. (1)~Exact rational arithmetic: Lemma~\ref{L4} from the printed potentials, the vanishing of \eqref{reg} at a horizon (its value there, not the next order), all identities and polynomial inequalities of Sections~\ref{sA} to~\ref{sSix}, and the inequalities of Section~\ref{sBB} for each $n$ from $6$ to $399$. (2)~Separate floating-point code without deformation or trial function: it follows the static solution from the horizon and counts zeros. A run over 2565 holes with two step sizes gave the predicted answer every time, among them 1260 charged anti-de~Sitter holes without a zero. (3)~The linearised Einstein--Maxwell equations from the full metric, in modular arithmetic. (4)~The numbers of Section~\ref{sNum}. Each program contains controls, changed statements that must be rejected. A test at sample points is not a proof; the proofs are the ones on paper.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{Ar} S.~Aretakis, Stability and instability of extreme \RN\ black hole spacetimes for linear scalar perturbations I, Commun.\ Math.\ Phys.\ 307 (2011) 17, arXiv:1110.2007.
+\bibitem{BDM} R.~Bousso, O.~DeWolfe, R.~C.~Myers, Unbounded entropy in spacetimes with positive cosmological constant, Found.\ Phys.\ 33 (2003) 297, arXiv:hep-th/0205080.
+\bibitem{CLS} R.-G.~Cai, L.~Li, H.-T.~Sun, Instability in charged Gauss--Bonnet--de~Sitter black holes, Phys.\ Rev.\ D 105 (2022) 064032, arXiv:2109.06425.
+\bibitem{Ca} A.~Canli, Scalar-type mode stability of static vacuum black holes with a cosmological constant in every dimension, preprint, December 2026, \url{https://github.com/arhancanli/quantavane-black-hole-stability}.
+\bibitem{CLM} V.~Cardoso, M.~Lemos, M.~Marques, On the instability of \RN\ black holes in de~Sitter backgrounds, Phys.\ Rev.\ D 80 (2009) 127502, arXiv:1001.0019.
+\bibitem{DS} O.~J.~C.~Dias, J.~E.~Santos, Origin of the \RN--de~Sitter instability, Phys.\ Rev.\ D 102 (2020) 124039, arXiv:2005.03673.
+\bibitem{DR} M.~Durkee, H.~S.~Reall, Perturbations of near-horizon geometries and instabilities of Myers--Perry black holes, Phys.\ Rev.\ D 83 (2011) 104044, arXiv:1012.4805.
+\bibitem{HLZ} K.~Hinterbichler, J.~Levin, C.~Zukowski, Kaluza--Klein towers on general manifolds, Phys.\ Rev.\ D 89 (2014) 086007, arXiv:1310.6353.
+\bibitem{HI} S.~Hollands, A.~Ishibashi, Instabilities of extremal rotating black holes in higher dimensions, Commun.\ Math.\ Phys.\ 339 (2015) 949, arXiv:1408.0801.
+\bibitem{HW} S.~Hollands, R.~M.~Wald, Stability of black holes and black branes, Commun.\ Math.\ Phys.\ 321 (2013) 629, arXiv:1201.0463.
+\bibitem{IK11} A.~Ishibashi, H.~Kodama, Perturbations and stability of static black holes in higher dimensions, Prog.\ Theor.\ Phys.\ Suppl.\ 189 (2011) 165, arXiv:1103.6148.
+\bibitem{Kin} S.~Kinoshita, New branch of Kaluza--Klein compactification, Phys.\ Rev.\ D 76 (2007) 124003, arXiv:0710.0707.
+\bibitem{KiM} S.~Kinoshita, S.~Mukohyama, Thermodynamic and dynamical stability of Freund--Rubin compactification, JCAP 06 (2009) 020, arXiv:0903.4782.
+\bibitem{KI2} H.~Kodama, A.~Ishibashi, Master equations for perturbations of generalized static black holes with charge in higher dimensions, Prog.\ Theor.\ Phys.\ 111 (2004) 29, arXiv:hep-th/0308128.
+\bibitem{KZ2} R.~A.~Konoplya, A.~Zhidenko, Stability of higher dimensional \RN--anti-de~Sitter black holes, Phys.\ Rev.\ D 78 (2008) 104017, arXiv:0809.2048.
+\bibitem{KZ3} R.~A.~Konoplya, A.~Zhidenko, Instability of higher dimensional charged black holes in the de~Sitter world, Phys.\ Rev.\ Lett.\ 103 (2009) 161101, arXiv:0809.2822.
+\bibitem{KZ4} R.~A.~Konoplya, A.~Zhidenko, Instability of $D$-dimensional extremally charged \RN(--de~Sitter) black holes: extrapolation to arbitrary $D$, Phys.\ Rev.\ D 89 (2014) 024011, arXiv:1309.7667.
+\bibitem{LSZ} H.-F.~Liu, Q.~Su, D.-F.~Zeng, Quasinormal modes of \RN-AdS black holes under physical field-vanishing boundary conditions, arXiv:2512.01694.
+\bibitem{Ta} K.~Tanabe, Instability of the de~Sitter \RN\ black hole in the $1/D$ expansion, Class.\ Quant.\ Grav.\ 33 (2016) 125016, arXiv:1511.06059.
+\bibitem{Vi} E.~Vitchev, Mode stability of \RN--Tangherlini black holes in the scalar gravitational sector, for $D=6$--$11$ and every charge up to extremality, preprint, 23 November 2026, doi:10.5281/zenodo.24478146.
+\end{thebibliography}
+\end{document}
