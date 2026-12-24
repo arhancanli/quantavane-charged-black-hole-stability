@@ -1,6 +1,6 @@
 # Charged static black holes with a cosmological constant: exactly one critical charge in every dimension D ≥ 7
 
-**Arhan Canli** (Quantavane). Preprint, version 3.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 3.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 **Main result.** Static black holes with a positive cosmological constant Λ and a large electric charge are unstable in D ≥ 7 dimensions; Konoplya and Zhidenko discovered this numerically in 2009. The paper proves: for every D ≥ 7 and every ratio 0 < r_h/r_c < 1 of the radii of the event and the cosmological horizon there is exactly one critical charge. A growing mode of scalar type exists if and only if the charge is larger. The proof uses no computer.
 
