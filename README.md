@@ -1,6 +1,6 @@
 # Charged static black holes with a cosmological constant: exactly one critical charge in every dimension D ≥ 7
 
-**Arhan Canli** (Quantavane). Preprint, version 3.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 3.3, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 **Main result.** Static black holes with a positive cosmological constant Λ and a large electric charge are unstable in D ≥ 7 dimensions; Konoplya and Zhidenko discovered this numerically in 2009. The paper proves: for every D ≥ 7 and every ratio 0 < r_h/r_c < 1 of the radii of the event and the cosmological horizon there is exactly one critical charge. A growing mode of scalar type exists if and only if the charge is larger. The proof uses no computer.
 
@@ -74,6 +74,7 @@ that is 0.4217 < r_h/r_c < 0.6485. This is the range in which the near-horizon m
 - E. Vitchev (2026): charged holes with Λ = 0 in D = 6 to 11.
 
 We know of no earlier proof of Theorem 1 for charged holes in D ≥ 5, of Theorems 2 and 3, or of Theorems 5, 7, 8, 10, 11, 12 and 14. For holes without charge (Q = 0, Λ < 0, D ≥ 5) two parts of Theorem 1 were known: Birmingham and Mokhtari solved the massless hyperbolic hole, and P. T. Chruściel, E. Delay and P. Klinger ([arXiv:1710.07597](https://arxiv.org/abs/1710.07597), 2017) found positive deformed potentials for ranges of small masses (flat horizons; spherical ones in D = 6 and 7; hyperbolic ones if the first eigenvalue of the horizon is large enough). They do not treat charged holes. All masses without charge are in the companion paper. Theorem 6 for D = 5 is due to Kodama and Ishibashi. For Λ > 0 and D = 7 to 11 the instability at extremality, the critical charge and the unstable harmonics were known numerically. Section 1.7 of the paper lists where we looked, what was refused and what we did not search. Theorems 12 and 14 use the stability of holes without charge from the companion paper.
+- P. Hintz (2017, [arXiv:1702.05239](https://arxiv.org/abs/1702.05239)): in D = 4 every stationary solution close to a non-degenerate Reissner–Nordström–de Sitter solution is a slowly rotating Kerr–Newman–de Sitter solution. Not cited in versions 1.0 to 3.2. Slowly rotating charged black holes with a positive cosmological constant in D ≥ 5, and the growing mode that they inherit for D ≥ 7 above the critical charge, are the subject of two later preprints: [odd D, equal angular momenta](https://github.com/arhancanli/quantavane-rotating-black-hole-instability) and [every D, all rotation planes](https://github.com/arhancanli/quantavane-rotating-black-holes-every-dimension).
 
 ## Programs
 Details are in `programs/README.txt`. Python; programs 3, 7, 8 and 12 need numpy. The proofs of Theorems 11, 12 and 14 use no program. The other proofs do not depend on them either, with two exceptions: Theorem 6 (D = 7, l = 3) and Theorem 8 use the signs of explicit polynomials that `check_order.py` verifies in exact arithmetic, and Theorem 8(d) and the enclosures of the critical charge are computations with interval arithmetic.
