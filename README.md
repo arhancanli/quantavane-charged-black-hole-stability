@@ -4,7 +4,7 @@
 
 **Main result.** Static black holes with a positive cosmological constant Λ and a large electric charge are unstable in D ≥ 7 dimensions; Konoplya and Zhidenko discovered this numerically in 2009. The paper proves: for every D ≥ 7 and every ratio 0 < r_h/r_c < 1 of the radii of the event and the cosmological horizon there is exactly one critical charge. A growing mode of scalar type exists if and only if the charge is larger. The proof uses no computer.
 
-Known before: the critical charge as a numerical curve for D = 7 to 11 (Dias and Santos 2020), for r_h → r_c (Cardoso, Lemos and Marques 2009) and at leading order in 1/D, one for each harmonic (Tanabe 2015). The method rests on the master equations and the S-deformation of Kodama and Ishibashi, and on the deformation built from a static solution (Kimura and Tanaka 2018). New is that the deformation of one hole works for all holes with less charge.
+Known before: the critical charge as a numerical curve for D = 7 to 11 (Dias and Santos 2020), for r_h → r_c (Cardoso, Lemos and Marques 2009) and at leading order in 1/D, one for each harmonic (Tanabe 2015), who also noted that the one of l = 2 is the smallest. The method rests on the master equations and the S-deformation of Kodama and Ishibashi, and on the deformation built from a static solution (Kimura and Tanaka 2018). New is that the deformation of one hole works for all holes with less charge.
 
 The paper also contains the results of the earlier versions: Λ < 0, extremal holes, and D = 6.
 
@@ -30,7 +30,7 @@ that is 0.4217 < r_h/r_c < 0.6485. This is the range in which the near-horizon m
 
 **Corollary 13.** Without a growing mode the static solution that is bounded at the cosmological horizon has no zero.
 
-**Computed, not proved:** l = 2 is the first harmonic to grow in D = 7 to 12, 14, 17 and 20, wherever the computation resolves it.
+**Computed, not proved:** l = 2 is the first harmonic to grow in D = 7 to 12, 14, 17 and 20, wherever the computation resolves it. That higher harmonics are more stable was stated before from numerical work by Konoplya and Zhidenko (2007, 2014, D up to 11), and at leading order in 1/D by Tanabe (2015), Chen and Li (2017) and Li, Zhang and Chen (2019). Versions up to 3.0 did not say this.
 
 ### Non-extremal holes (Λ > 0, round horizon; version 2.0)
 **Theorem 7.** The special cases D = 6 and D = 7 of Theorem 12, with bounds. In D = 6 there is one critical charge for 0.4217 < r_h/r_c < 0.6485, and for all other ratios no hole has a growing mode.
@@ -65,7 +65,7 @@ that is 0.4217 < r_h/r_c < 0.6485. This is the range in which the near-horizon m
 - Konoplya and Zhidenko (2008, 2009, 2014): numerical stability for Λ < 0, D = 5 to 11; discovery of the instability for Λ > 0, D ≥ 7, with the static mode at the threshold.
 - Kodama (2004): neutral holes with horizons of constant curvature have no regular static perturbation except changes of the mass and rotations. Not cited in versions 1.0 to 2.1.
 - Cardoso, Lemos and Marques (2009): the instability near r_h = r_c and its threshold, and a sufficient criterion that, evaluated numerically in D = 7 to 11, is stronger than the closed bound of Theorem 9. Bousso, DeWolfe and Myers (2002): the masses on products of (anti-)de Sitter space and a sphere, with the same threshold.
-- Tanabe (2015): the critical charge at leading order in 1/D, one for each harmonic.
+- Tanabe (2015): the critical charge at leading order in 1/D, one for each harmonic, and that the one of l = 2 is the smallest.
 - Kimura (2017), Kimura and Tanaka (2018): S-deformations built from static solutions; one exists for every stable potential. Not cited in versions 1.0 to 2.1.
 - Liu, Su and Zeng (2025): the condition on the master fields for fixed metric and field strength at infinity in D = 4.
 - Dias and Santos (2020): the near-horizon origin of the instability, its presence at extremality for all r_h/r_c in D ≥ 7 (numerical), the critical charge as a numerical curve in D = 7 to 11, the harmonics that grow in D = 6 to 11, and the window and growing modes in D = 6.
