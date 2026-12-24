@@ -1,8 +1,8 @@
 # Scalar-type gravitational modes of charged static black holes with a cosmological constant
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 2.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
-Kodama and Ishibashi reduced the linear perturbations of charged static black holes in D dimensions to master equations. For perturbations of scalar type, Table I of the review ([arXiv:1103.6148](https://arxiv.org/abs/1103.6148)) has question marks for charged holes with a cosmological constant Λ < 0 in D ≥ 5 and Λ > 0 in D ≥ 6. The paper proves which way the answer goes for Λ < 0 and for extremal holes with Λ > 0.
+Kodama and Ishibashi reduced the linear perturbations of charged static black holes in D dimensions to master equations. For perturbations of scalar type, Table I of the review ([arXiv:1103.6148](https://arxiv.org/abs/1103.6148)) has question marks for charged holes with a cosmological constant Λ < 0 in D ≥ 5 and Λ > 0 in D ≥ 6. The paper proves which way the answer goes for Λ < 0 and for extremal holes with Λ > 0. Version 2.0 adds the non-extremal holes: in D = 6 and D = 7 there is exactly one critical charge for each ratio of the two horizon radii.
 
 ## Results
 Metric function f = K − λr² − 2M/r^(D−3) + Q²/r^(2D−6), λ = 2Λ/((D−1)(D−2)), K = 1, 0, −1. "Extremal" means that the event horizon and the inner (Cauchy) horizon coincide. r_h is the event horizon, r_c the cosmological horizon.
@@ -17,28 +17,49 @@ Metric function f = K − λr² − 2M/r^(D−3) + Q²/r^(2D−6), λ = 2Λ/((D�
 
 that is 0.4217 < r_h/r_c < 0.6485. This is the range in which the near-horizon mass violates the Breitenlohner–Freedman bound of AdS₂. For extremal holes outside it no scalar-type mode grows.
 
+### New in version 2.0 (Λ > 0, round horizon)
+**Theorem 7 (one critical charge).** In D = 7, for every 0 < r_h/r_c < 1, there is exactly one critical charge Q_* < Q_ext, and the hole has a growing scalar-type mode if and only if Q > Q_*. In D = 6 the same holds for 0.4217 < r_h/r_c < 0.6485, and for all other ratios no hole has a growing mode. The same order in the charge holds at fixed Λ r_h².
+
+**Theorem 8 (D = 6).** Every unstable non-extremal hole has r_h f′(r_h) < 10⁻⁹. Extremal holes outside the closed interval of Theorem 3 have a neighbourhood of holes without growing modes.
+
+**Theorem 9 (D ≥ 7).** A closed formula for an upper bound of the critical charge as a function of r_h/r_c, and a linear condition for the absence of growing modes. Both are sharp for r_h → r_c.
+
+**Theorems 5, 6 and 10.** For a fixed harmonic l the holes lie on segments that end at an extremal hole or in the limit r_c → r_h; if nothing grows at an extremal end, nothing grows on the segment. Harmonics l ≥ D − 3 never grow, and in D = 7 only l = 2 can. In every D ≥ 8 there are extremal holes in which l = 3 grows. Which harmonics grow in D = 6 to 11 was found numerically by Dias and Santos.
+
+**Enclosures by interval arithmetic.** Two values of Q/Q_ext for each r_h/r_c. At the first one no scalar-type mode with any l grows, at the second one a mode with l = 2 grows. In D = 7 the critical charge lies between them. For D ≥ 8 it is not proved that the critical charge is unique, so there each line is a statement on the two printed charges only.
+
+| r_h/r_c | D = 7 | D = 8 | D = 9 | D = 10 | D = 11 |
+|---|---|---|---|---|---|
+| 0.4 | 0.99765–0.99800 | 0.9851–0.9864 | 0.9699–0.9735 | 0.9546–0.9614 | 0.9310–0.9512 |
+| 0.5 | 0.99106–0.99176 | 0.9622–0.9652 | 0.9343–0.9395 | 0.9119–0.9188 | 0.8944–0.9026 |
+| 0.6 | 0.9800–0.9816 | 0.9304–0.9359 | 0.8877–0.8964 | 0.8553–0.8665 | 0.8308–0.8440 |
+| 0.7 | 0.9679–0.9704 | 0.8957–0.9038 | 0.8372–0.8498 | 0.7938–0.8097 | 0.7613–0.7798 |
+| 0.8 | 0.9572–0.9606 | 0.8610–0.8718 | 0.7871–0.8036 | 0.7330–0.7536 | 0.6923–0.7161 |
+| 0.9 | 0.9451–0.9494 | 0.8217–0.8355 | 0.7344–0.7549 | 0.6715–0.6968 | 0.6239–0.6530 |
+| 0.95 | 0.9331–0.9383 | 0.7964–0.8121 | 0.7042–0.7271 | 0.6380–0.6660 | 0.5879–0.6197 |
+
 ## Limits
 - Single modes of the linearised equations. "Unstable" means one regular growing mode. "No growing mode" is not decay; there is no rate, no bound for sums of infinitely many modes and no non-linear statement.
-- In D = 6 the instability is extremely weak: σ r_h is about 8 × 10⁻¹⁵ at Q²/r_h⁶ = 0.62, and the mode is gone when r_h f′(r_h) exceeds about 1.15 × 10⁻¹³ (both numerical).
-- Theorems 2 and 3 are for the round sphere. For other horizons Theorem 3 is false; an example is S² × S² with Q²/r_h⁶ = 1/2.
-- Open: the threshold curve for non-extremal holes with Λ > 0, and the non-extremal holes in D = 6 away from the interval.
+- In D = 6 the instability is extremely weak: numerically σ r_h is at most about 1.4 × 10⁻¹⁴, and the mode is gone when r_h f′(r_h) exceeds about 2 × 10⁻¹³ at the most favourable charge. The proved bound 10⁻⁹ is not sharp. The width behaves like exp(−π/ν), where ν² ≤ 0.0085 measures how far the near-horizon bound is violated.
+- Theorems 2, 3 and 5 to 10 are for the round sphere. For other horizons Theorem 3 is false; an example is S² × S² with Q²/r_h⁶ = 1/2.
+- Open: a proof that the critical charge is unique for D ≥ 8 (numerically there is one in D ≤ 11, Dias and Santos); explicit bounds for small r_h/r_c; which harmonic grows first in D ≥ 8.
 - For Λ < 0 in D = 4, 5, 6 other conditions at infinity exist and are not treated.
 
 ## Credits
-- Kodama and Ishibashi: the master equations, the method of S-deformation, tensor and vector modes, charged holes in D = 4, 5 (Λ ≥ 0) and D = 4 (Λ < 0).
+- Kodama and Ishibashi: the master equations, the method of S-deformation, tensor and vector modes (charged holes with K = −1 in their review of 2011), charged holes in D = 4, 5 (Λ ≥ 0) and D = 4 (Λ < 0). The condition in Theorem 9 for the absence of growing modes is positivity of their deformed potential.
 - Konoplya and Zhidenko (2008, 2009, 2014): numerical stability for Λ < 0, D = 5 to 11; discovery of the instability for Λ > 0, D ≥ 7.
-- Cardoso, Lemos and Marques (2009): the instability near r_h = r_c and its threshold. Bousso, DeWolfe and Myers (2002): the masses on products of (anti-)de Sitter space and a sphere, with the same threshold.
+- Cardoso, Lemos and Marques (2009): the instability near r_h = r_c and its threshold, and a sufficient criterion that, evaluated numerically in D = 7 to 11, is stronger than the closed bound of Theorem 9. Bousso, DeWolfe and Myers (2002): the masses on products of (anti-)de Sitter space and a sphere, with the same threshold.
 - Tanabe (2015): the critical charge at large D.
 - Liu, Su and Zeng (2025): the condition on the master fields for fixed metric and field strength at infinity in D = 4.
-- Dias and Santos (2020): the near-horizon origin of the instability, its presence at extremality for all r_h/r_c in D ≥ 7 (numerical), and the window and growing modes in D = 6.
+- Dias and Santos (2020): the near-horizon origin of the instability, its presence at extremality for all r_h/r_c in D ≥ 7 (numerical), the critical charge as a numerical curve in D = 7 to 11, the harmonics that grow in D = 6 to 11, and the window and growing modes in D = 6.
 - Hinterbichler, Levin and Zukowski (2013): the D = 6 window for the product AdS₂ × S⁴, in words.
 - Durkee and Reall; Hollands and Wald; Hollands and Ishibashi: violation of the near-horizon bound implies instability.
 - E. Vitchev (2026): charged holes with Λ = 0 in D = 6 to 11.
 
-We have not found an earlier proof of Theorem 1 for D ≥ 5, of Theorem 2, or of Theorem 3. Section 1.5 of the paper lists where we looked, what was refused and what we did not search.
+We know of no earlier proof of Theorem 1 for D ≥ 5, of Theorems 2 and 3, or of Theorems 5, 7, 8 and 10. Theorem 6 for D = 5 is due to Kodama and Ishibashi. For Λ > 0 and D = 7 to 11 the instability at extremality, the critical charge and the unstable harmonics were known numerically. Section 1.6 of the paper lists where we looked, what was refused and what we did not search.
 
 ## Programs
-Details are in `programs/README.txt`. Python; only the third program needs numpy. The proofs do not depend on them.
+Details are in `programs/README.txt`. Python; programs 3, 7 and 8 need numpy. The proofs do not depend on them, with two exceptions: Theorem 6 (D = 7, l = 3) and Theorem 8 use the signs of explicit polynomials that `check_order.py` verifies in exact arithmetic, and Theorem 8(d) and the enclosures of the critical charge are computations with interval arithmetic.
 
 | Program | What it does |
 |---|---|
@@ -46,6 +67,11 @@ Details are in `programs/README.txt`. Python; only the third program needs numpy
 | `check_static.py` | separate floating-point code: counts zeros of the static solution for up to 2565 holes |
 | `check_einstein_maxwell.py` | the master equations and the formulas for metric and potential, from the linearised Einstein–Maxwell equations of the full metric, modulo a prime |
 | `check_growth.py` | the growth rates and thresholds quoted in the paper (numerical) |
+| `check_order.py` | new: exact rational numbers, polynomials for Theorems 6 and 8 |
+| `check_charge.py` | new: exact rational numbers, the proofs of Theorems 7, 9 and 10 |
+| `strip_d6.py` | new: interval arithmetic, three unstable non-extremal holes in D = 6 |
+| `critical_charge.py` | new: interval arithmetic, the enclosures in the table above |
+| `certify_boxes.py`, `random_holes.py` | extra: the threshold on a range of parameters; a floating-point test at random holes |
 
 ## Status
 Not peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
