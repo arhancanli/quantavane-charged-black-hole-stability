@@ -10,7 +10,7 @@
 \emergencystretch=1.5em
 \title{Charged static black holes with a cosmological constant:\\ exactly one critical charge in every dimension $D\ge7$}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
-\date{Preprint, version 3.1, 24 December 2026. Not peer reviewed.}
+\date{Preprint, version 3.2, 24 December 2026. Not peer reviewed.}
 \begin{document}
 \maketitle
 \begin{abstract}\noindent
@@ -120,7 +120,7 @@ Let $\la>0$. In Theorem~\ref{Cone} the horizon is the round sphere or any compac
 \end{enumerate}\end{theorem}
 $M_c$ is the mass of the limiting case $r_h=r_c$ with $Q^2/r_h^{2N}=\hat q$. It is larger than the mass of every uncharged black hole with the same $\Lambda$, and smaller than the upper limit of the masses of the charged ones. Theorem~\ref{One} is contained in Theorem~\ref{Main} and stays for its bounds and its window in $D=6$.
 
-\emph{Computed, not proved.} In $D=7$ to $12$, $14$, $17$ and $20$, at up to ten values of $r_h/r_c$ between $0.15$ and $0.98$ each, the first harmonic to grow is $l=2$ wherever the computation resolves it (program~12), so there $Q_*=Q_{l=2}$. We have no proof that this is always so. That higher harmonics are more stable was stated before from numerical work by Konoplya and Zhidenko \cite{KZ1,KZ4} for $D$ up to $11$, and at leading order in $1/D$ in \cite{Ta,CLi,LZC}. Versions up to 3.0 did not say this.
+\emph{Computed, not proved.} In $D=7$ to $12$, $14$, $17$ and $20$, at up to ten values of $r_h/r_c$ between $0.15$ and $0.98$ each, the first harmonic to grow is $l=2$ wherever the computation resolves it (program~12), so there $Q_*=Q_{l=2}$. The later paper \cite{L2} proves it: for $D\ge4$ and $\Lambda\ge0$, if any mode of a charged hole with a round horizon grows, one with $l=2$ grows. So $Q_*$ in Theorems~\ref{Main} and~\ref{Mass} is the critical charge of $l=2$. That proof uses this paper and is computer-assisted for $D\ge8$. That higher harmonics are more stable was stated before from numerical work by Konoplya and Zhidenko \cite{KZ1,KZ4} for $D$ up to $11$, and at leading order in $1/D$ in \cite{Ta,CLi,LZC}. Versions up to 3.0 did not say this.
 
 \subsection{What the theorems say and what they do not say}\label{limits}
 \emph{``Unstable''} means here: there is one regular mode that grows like $e^{\s t}$. \emph{``No growing mode''} means only that; it is not decay. No rate, no bound for sums of infinitely many modes and no non-linear statement follows, and at extremal horizons derivatives of perturbations can grow like powers of time even without a growing mode \cite{Ar}. The tensor and vector types are cited, not treated.
@@ -131,7 +131,7 @@ $M_c$ is the mass of the limiting case $r_h=r_c$ with $Q^2/r_h^{2N}=\hat q$. It 
 
 \emph{Which holes are compared.} Theorem~\ref{Ord} refers to one harmonic at a time, because $A$ depends on $l$. Theorem~\ref{Main} compares holes with the same $r_h/r_c$ or the same $\Lambda r_h^2$, Theorem~\ref{Mass} holes with the same mass and $\Lambda$. Other families, such as fixed charge and $\Lambda$ with a falling mass, are not treated.
 
-\emph{Open.} A proof that $l=2$ is always the first harmonic to grow; explicit bounds of the critical charge for small $r_h/r_c$; other families of holes; other conditions at infinity for $\la<0$ in $D=4,5,6$; rotating holes.
+\emph{Open.} Explicit bounds of the critical charge for small $r_h/r_c$; other families of holes; other conditions at infinity for $\la<0$ in $D=4,5,6$; rotating holes.
 
 \subsection{The search for earlier work}\label{search}
 On 24 December 2026 we read \cite{KZ3,CLM,KZ4,DS,Ta,CLS,BDM,HLZ,DR,HI,IK11} in the relevant parts and \cite{KZ2,HW,Kin,KiM,Vi} in abstract. INSPIRE: the titles of all papers that cite \cite{KI2} (396), \cite{CLM} and \cite{DS}, and most of those that cite \cite{KZ3}; for \cite{KZ4,Ta,KZ2,BDM} filtered by words; all papers since 2020 listed for O.~Dias and J.~Santos. DataCite, which contains Zenodo and arXiv: titles on charged holes, on \RN--de~Sitter, on Kodama--Ishibashi and on stability in higher dimensions. (Two preprints of D.~Coates on Zenodo treat the coupled perturbations in $D=4$ near the triple horizon; by their abstracts they show that frequencies leave every bounded set, not that modes grow. A certificate of D.~Garman on Zenodo treats damped modes in $D=4$.) arXiv: all titles in gr-qc and hep-th from 17 to 23 December 2026 (there was no list of 24 December yet when we looked). HAL, MathOverflow, GitHub (repositories with all branches and pull requests) and the public list of works on hexagonmath.org: nothing on this subject. Not available: OpenAlex and part of Semantic Scholar (requests refused) and one doctoral thesis (Southampton) that cites \cite{DS} (server refused). Not searched: Google Scholar, ADS. Many of these lists were filtered by words of the titles, so something may have been missed. The work \cite{CDK} on neutral holes, which uses the words of Riemannian geometry, was missed in versions 1.0 and 2.0.
@@ -509,6 +509,7 @@ AI tools were used for assistance in all parts of this work: finding and writing
 \bibitem{KZ2} R.~A.~Konoplya, A.~Zhidenko, Stability of higher dimensional \RN--anti-de~Sitter black holes, Phys.\ Rev.\ D 78 (2008) 104017, arXiv:0809.2048.
 \bibitem{KZ3} R.~A.~Konoplya, A.~Zhidenko, Instability of higher dimensional charged black holes in the de~Sitter world, Phys.\ Rev.\ Lett.\ 103 (2009) 161101, arXiv:0809.2822.
 \bibitem{KZ4} R.~A.~Konoplya, A.~Zhidenko, Instability of $D$-dimensional extremally charged \RN(--de~Sitter) black holes: extrapolation to arbitrary $D$, Phys.\ Rev.\ D 89 (2014) 024011, arXiv:1309.7667.
+\bibitem{L2} A.~Canli, Charged static black holes with a cosmological constant $\Lambda\ge0$: if any mode grows, a mode with $l=2$ grows, preprint, version 1.0, December 2026, \url{https://github.com/arhancanli/quantavane-l2-decides-charged-black-holes}.
 \bibitem{LSZ} H.-F.~Liu, Q.~Su, D.-F.~Zeng, Quasinormal modes of \RN-AdS black holes under physical field-vanishing boundary conditions, arXiv:2512.01694.
 \bibitem{LZC} P.-C.~Li, C.-Y.~Zhang, B.~Chen, The fate of instability of de~Sitter black holes at large $D$, JHEP 11 (2019) 042, arXiv:1909.02685.
 \bibitem{Ta} K.~Tanabe, Instability of the de~Sitter \RN\ black hole in the $1/D$ expansion, Class.\ Quant.\ Grav.\ 33 (2016) 125016, arXiv:1511.06059.
