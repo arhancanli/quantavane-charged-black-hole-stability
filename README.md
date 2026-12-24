@@ -1,6 +1,6 @@
 # Charged static black holes with a cosmological constant: exactly one critical charge in every dimension D ≥ 7
 
-**Arhan Canli** (Quantavane). Preprint, version 3.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 3.2, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 **Main result.** Static black holes with a positive cosmological constant Λ and a large electric charge are unstable in D ≥ 7 dimensions; Konoplya and Zhidenko discovered this numerically in 2009. The paper proves: for every D ≥ 7 and every ratio 0 < r_h/r_c < 1 of the radii of the event and the cosmological horizon there is exactly one critical charge. A growing mode of scalar type exists if and only if the charge is larger. The proof uses no computer.
 
@@ -30,7 +30,7 @@ that is 0.4217 < r_h/r_c < 0.6485. This is the range in which the near-horizon m
 
 **Corollary 13.** Without a growing mode the static solution that is bounded at the cosmological horizon has no zero.
 
-**Computed, not proved:** l = 2 is the first harmonic to grow in D = 7 to 12, 14, 17 and 20, wherever the computation resolves it. That higher harmonics are more stable was stated before from numerical work by Konoplya and Zhidenko (2007, 2014, D up to 11), and at leading order in 1/D by Tanabe (2015), Chen and Li (2017) and Li, Zhang and Chen (2019). Versions up to 3.0 did not say this.
+**Computed, not proved:** l = 2 is the first harmonic to grow in D = 7 to 12, 14, 17 and 20, wherever the computation resolves it. That higher harmonics are more stable was stated before from numerical work by Konoplya and Zhidenko (2007, 2014, D up to 11), and at leading order in 1/D by Tanabe (2015), Chen and Li (2017) and Li, Zhang and Chen (2019). Versions up to 3.0 did not say this. A computer-assisted proof for every D is in a separate paper, https://github.com/arhancanli/quantavane-l2-decides-charged-black-holes; it uses Theorems 2, 6 and 12 of this one.
 
 ### Non-extremal holes (Λ > 0, round horizon; version 2.0)
 **Theorem 7.** The special cases D = 6 and D = 7 of Theorem 12, with bounds. In D = 6 there is one critical charge for 0.4217 < r_h/r_c < 0.6485, and for all other ratios no hole has a growing mode.
@@ -57,7 +57,7 @@ that is 0.4217 < r_h/r_c < 0.6485. This is the range in which the near-horizon m
 - Single modes of the linearised equations. "Unstable" means one regular growing mode. "No growing mode" is not decay; there is no rate, no bound for sums of infinitely many modes and no non-linear statement.
 - In D = 6 the instability is extremely weak: numerically σ r_h is at most about 1.4 × 10⁻¹⁴, and the mode is gone when r_h f′(r_h) exceeds about 2 × 10⁻¹³ at the most favourable charge. The proved bound 10⁻⁹ is not sharp. The width behaves like exp(−π/ν), where ν² ≤ 0.0085 measures how far the near-horizon bound is violated.
 - Theorems 2, 3, 5 to 10, 12 and 14 are for the round sphere. For other horizons Theorem 3 is false; an example is S² × S² with Q²/r_h⁶ = 1/2.
-- Open: a proof that l = 2 is always the first harmonic to grow; explicit bounds of the critical charge for small r_h/r_c; other families of holes, such as fixed charge and Λ with a falling mass.
+- Open: explicit bounds of the critical charge for small r_h/r_c; other families of holes, such as fixed charge and Λ with a falling mass.
 - For Λ < 0 in D = 4, 5, 6 other conditions at infinity exist and are not treated.
 
 ## Credits
