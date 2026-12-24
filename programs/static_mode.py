@@ -19,15 +19,17 @@ def fK(n,y,qe,be,d):
     g=r2m+(be*v+2*v-v*v)/(1+be)
     return (fe+d*g)/y
 def yc_of(n,qe,be,d):
-    lo=np.full_like(d,1e-14); hi=np.full_like(d,1e9)
+    lo=np.full_like(d,1e-14); hi=np.full_like(d,1e17)
     # f/y positive near 0 (if f'(1)>0), one zero: cosmological horizon
-    for _ in range(70):
+    for _ in range(80):
         mid=np.sqrt(lo*hi); p=fK(n,mid,qe,be,d)>0
         lo=np.where(p,mid,lo); hi=np.where(p,hi,mid)
-    return np.sqrt(lo*hi)
+    yc=np.sqrt(lo*hi); assert np.all(yc<1e16),'cosmological horizon not found: r_c^N above 1e16'
+    return yc
 def theta_end(n,l,A,d,h=0.05,tmax=14.,eps=0.,path=False):
     A,d,eps=np.broadcast_arrays(np.asarray(A,float),np.asarray(d,float),np.asarray(eps,float)); A=A.ravel(); d=d.ravel(); eps=eps.ravel()
     N,m,k2,qe,le,be,lam,q=hole(n,l,A,d)
+    assert np.all(d>0) and np.all(A>0),'only non-extremal holes'
     yc=yc_of(n,qe,be,d); phi=np.abs((n+2)*qe-1)/(n+1)
     kap=d*(2+N*(be+2)/(1+be)); v0=kap/N/np.maximum(phi,1e-3)
     t0=np.log(np.minimum(v0,1.)*1e-5/yc); steps=int(np.ceil((tmax-t0.min())/h)); H=(tmax-t0)/steps
@@ -50,6 +52,7 @@ def theta_end(n,l,A,d,h=0.05,tmax=14.,eps=0.,path=False):
         th=th+H/6*(a+2*b+2*c+dd); t=t+H
         if path: y,F,K,U,w=co(t); Ys.append(y); Gs.append(K*np.tan(th)/(y*F)/(N*(1+y)))   # -d log(u)/dy
     if path: return np.array(Ys).T,np.array(Gs).T,yc,th
+    assert np.all(np.isfinite(th)),'integration failed'
     return th,yc,q,lam,le,qe
 def threshold(n,l,A,lo,hi,passes=4,k=9,**kw):
     """largest delta/lam_e in [lo,hi] with an instability, by sign only (4 passes of refinement); 0 if none, hi if always"""
@@ -69,3 +72,20 @@ def coords(n,A,d,le,qe,be):
     # Q_ext^2 at the same r_c: N(1-q)/(n+1) = (1-sc)(1-q sc)/(rc^2-sc)
     a=N/(n+1.); b=(1-sc)/(rc**2-sc); qx=(a-b)/(a-b*sc)
     return 1/rc,np.sqrt(q/qx),q,sc
+def at_ratio(n,l,rho,q):
+    """A and delta of the hole with r_h/r_c = rho and charge q"""
+    N=n-1; m=(l-1)*(l+n); sc=rho**N; l0=(1-sc)/(rho**-2-sc); lam=l0*(1-q*sc); b=(n+1)*(1-lam+q); A=(b+np.sqrt(b*b+16*m*q))/2
+    return A,N*(1-A*(A-2)/(2*n*A+4*m))/(n+1)-lam
+def selftest():
+    """controls: (1) the closed threshold q = 2/((D-3)(D-4)) for r_h -> r_c; (2) a shift of U by -+0.3 k^2 must turn 'stable' into 'unstable' and back;
+    (3) the computed g = -r u'/u satisfies r g' = g^2+N(1-2w)g-(U+r f' g)/f, and does not satisfy the same equation with 1-w instead of 1-2w"""
+    for n in (5,9):
+        c=2/((n-1)*(n-2)); A,d=at_ratio(n,2,.998,np.array([.96*c,1.04*c,.96*c,1.04*c])); a=theta_end(n,2,A,d,h=.2,eps=np.array([0.,0.,.3,-.3]))[0]>0
+        if list(a)!=[False,True,True,False]: return False
+    n,l=6,2; N=n-1.; A,d=at_ratio(n,l,.6,np.array([.3])); Y,G,yc,_=theta_end(n,l,A,d,h=.05,path=True); _,m,k2,qe,le,be,lam,q=hole(n,l,A,d)
+    y,g=Y[0],N*(1+Y[0])*G[0]; j=np.where((y>.02*yc[0])&(y<.6*yc[0]))[0]; rg=N*(1+y[j])*(g[j+1]-g[j-1])/(y[j+1]-y[j-1]); y,g=y[j],g[j]; s=1/(1+y); r2=(1+y)**(2/N); x=1-lam+q
+    f=1-lam*r2-x*s+q*s*s; rf=-2*lam*r2+N*x*s-2*N*q*s*s; w=(n*A*s/2)/(m+n*A*s/2); U=k2*(1-2*N*w/n)
+    res=lambda c:np.abs(rg-(g*g+N*(1-c*w)*g-(U+rf*g)/f)).max()/np.abs(U).max()
+    return bool(res(2)<1e-2 and res(1)>.1)
+if __name__=='__main__':
+    import sys; ok=selftest(); print('static_mode.py: controls',ok); print('RESULT ALL CHECKS PASSED' if ok else 'RESULT NOT PASSED'); sys.exit(0 if ok else 1)
