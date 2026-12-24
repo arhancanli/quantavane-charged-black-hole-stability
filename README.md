@@ -1,6 +1,6 @@
 # Scalar-type gravitational modes of charged static black holes with a cosmological constant
 
-**Arhan Canli** (Quantavane). Preprint, version 2.0, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 2.1, 24 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 Kodama and Ishibashi reduced the linear perturbations of charged static black holes in D dimensions to master equations. For perturbations of scalar type, Table I of the review ([arXiv:1103.6148](https://arxiv.org/abs/1103.6148)) has question marks for charged holes with a cosmological constant Λ < 0 in D ≥ 5 and Λ > 0 in D ≥ 6. The paper proves which way the answer goes for Λ < 0 and for extremal holes with Λ > 0. Version 2.0 adds the non-extremal holes: in D = 6 and D = 7 there is exactly one critical charge for each ratio of the two horizon radii.
 
@@ -56,7 +56,7 @@ that is 0.4217 < r_h/r_c < 0.6485. This is the range in which the near-horizon m
 - Durkee and Reall; Hollands and Wald; Hollands and Ishibashi: violation of the near-horizon bound implies instability.
 - E. Vitchev (2026): charged holes with Λ = 0 in D = 6 to 11.
 
-We know of no earlier proof of Theorem 1 for D ≥ 5, of Theorems 2 and 3, or of Theorems 5, 7, 8 and 10. Theorem 6 for D = 5 is due to Kodama and Ishibashi. For Λ > 0 and D = 7 to 11 the instability at extremality, the critical charge and the unstable harmonics were known numerically. Section 1.6 of the paper lists where we looked, what was refused and what we did not search.
+We know of no earlier proof of Theorem 1 for charged holes in D ≥ 5, of Theorems 2 and 3, or of Theorems 5, 7, 8 and 10. For holes without charge (Q = 0, Λ < 0, D ≥ 5) two parts of Theorem 1 were known: Birmingham and Mokhtari solved the massless hyperbolic hole, and P. T. Chruściel, E. Delay and P. Klinger ([arXiv:1710.07597](https://arxiv.org/abs/1710.07597), 2017) found positive deformed potentials for ranges of small masses (flat horizons; spherical ones in D = 6 and 7; hyperbolic ones if the first eigenvalue of the horizon is large enough). They do not treat charged holes. All masses without charge are in the companion paper. Theorem 6 for D = 5 is due to Kodama and Ishibashi. For Λ > 0 and D = 7 to 11 the instability at extremality, the critical charge and the unstable harmonics were known numerically. Section 1.6 of the paper lists where we looked, what was refused and what we did not search.
 
 ## Programs
 Details are in `programs/README.txt`. Python; programs 3, 7 and 8 need numpy. The proofs do not depend on them, with two exceptions: Theorem 6 (D = 7, l = 3) and Theorem 8 use the signs of explicit polynomials that `check_order.py` verifies in exact arithmetic, and Theorem 8(d) and the enclosures of the critical charge are computations with interval arithmetic.
