@@ -1,6 +1,6 @@
 # Charged static black holes with a cosmological constant: exactly one critical charge in every dimension D ≥ 7
 
-**Arhan Canli** (Quantavane). Preprint, version 3.3, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 3.4, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 **Main result.** Static black holes with a positive cosmological constant Λ and a large electric charge are unstable in D ≥ 7 dimensions; Konoplya and Zhidenko discovered this numerically in 2009. The paper proves: for every D ≥ 7 and every ratio 0 < r_h/r_c < 1 of the radii of the event and the cosmological horizon there is exactly one critical charge. A growing mode of scalar type exists if and only if the charge is larger. The proof uses no computer.
 
@@ -30,7 +30,7 @@ that is 0.4217 < r_h/r_c < 0.6485. This is the range in which the near-horizon m
 
 **Corollary 13.** Without a growing mode the static solution that is bounded at the cosmological horizon has no zero.
 
-**Computed, not proved:** l = 2 is the first harmonic to grow in D = 7 to 12, 14, 17 and 20, wherever the computation resolves it. That higher harmonics are more stable was stated before from numerical work by Konoplya and Zhidenko (2007, 2014, D up to 11), and at leading order in 1/D by Tanabe (2015), Chen and Li (2017) and Li, Zhang and Chen (2019). Versions up to 3.0 did not say this. A computer-assisted proof for every D is in a separate paper, https://github.com/arhancanli/quantavane-l2-decides-charged-black-holes; it uses Theorems 2, 6 and 12 of this one.
+**Computed here, not proved in this paper** (a [later preprint](https://github.com/arhancanli/quantavane-l2-decides-charged-black-holes) proves it for every D ≥ 7, for D ≥ 8 with the help of a computer)**:** l = 2 is the first harmonic to grow in D = 7 to 12, 14, 17 and 20, wherever the computation resolves it. That higher harmonics are more stable was stated before from numerical work by Konoplya and Zhidenko (2007, 2014, D up to 11), and at leading order in 1/D by Tanabe (2015), Chen and Li (2017) and Li, Zhang and Chen (2019). Versions up to 3.0 did not say this. A computer-assisted proof for every D is in a separate paper, https://github.com/arhancanli/quantavane-l2-decides-charged-black-holes; it uses Theorems 2, 6 and 12 of this one.
 
 ### Non-extremal holes (Λ > 0, round horizon; version 2.0)
 **Theorem 7.** The special cases D = 6 and D = 7 of Theorem 12, with bounds. In D = 6 there is one critical charge for 0.4217 < r_h/r_c < 0.6485, and for all other ratios no hole has a growing mode.
